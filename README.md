@@ -5,7 +5,7 @@ Full-cycle engineer: bots, automation, websites, AI agents. I build systems that
 Verifiable first: **[shulgin.is-a.dev/proof](https://shulgin.is-a.dev/proof/)** lists only links that open and can be checked in a minute.
 
 ### Machine-checked mathematics
-An agent pipeline that produces Lean 4 / Mathlib proofs, used to contribute to **[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**. Ten PRs merged after maintainer review, every proof of mine checked by the Lean kernel (`#print axioms` clean, no `native_decide`):
+An agent pipeline that produces Lean 4 / Mathlib proofs, used to contribute to **[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**. Eleven PRs merged after maintainer review, every proof of mine checked by the Lean kernel (`#print axioms` clean, no `native_decide`):
 
 - [PR #4245](https://github.com/google-deepmind/formal-conjectures/pull/4245): Erdos 1084, `f1(n) = n - 1` for unit-distance configurations on a line (merged June 15, 2026)
 - [PR #4244](https://github.com/google-deepmind/formal-conjectures/pull/4244): Erdos 1052, the 24-digit unitary perfect number via a sigma-star multiplicativity API (merged June 22, 2026)
@@ -14,6 +14,7 @@ An agent pipeline that produces Lean 4 / Mathlib proofs, used to contribute to *
 - [PR #6509](https://github.com/google-deepmind/formal-conjectures/pull/6509): Erdos 885, the `k = 4` case proved with an explicit witness from a computer search (merged September 23, 2026)
 - [PR #4379](https://github.com/google-deepmind/formal-conjectures/pull/4379): Erdos 90, the statement linked to an external Lean disproof, not my proof (merged September 23, 2026)
 - November 2026, four records linked to the Lean proofs in OpenAI's math release, not my proofs: Kaplansky's direct finiteness conjecture ([#7744](https://github.com/google-deepmind/formal-conjectures/pull/7744)) and its characteristic-zero idempotent case ([#7742](https://github.com/google-deepmind/formal-conjectures/pull/7742)), the Flint Hills series ([#7757](https://github.com/google-deepmind/formal-conjectures/pull/7757)), the Barker conjecture ([#7759](https://github.com/google-deepmind/formal-conjectures/pull/7759))
+- [PR #9468](https://github.com/google-deepmind/formal-conjectures/pull/9468): cleanup, unused binders removed from two statements, the Mean Value Problem and Erdos 757 (merged December 9, 2026)
 
 These are formalizations of known results and statements, not solutions of open problems.
 
